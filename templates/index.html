@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta  charset="UTF-8">
+        <title>Role-based acces </title>
+
+    </head>
+    <body>
+        <h1> chack your Access level</h1>
+        <form method="post">
+            <label for="role"> enter you role (admin, editor, viewer): </label>
+            <input type=" text"id=" role"name="role" required>
+            <button type="submit"> submit</button>
+
+        </form>
+        {% if massage%}
+        <h2>{{ massage}}</h2> 
+        {% endif %}
+
+    </body>
+    </html>
